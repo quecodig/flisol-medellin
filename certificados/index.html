@@ -97,6 +97,19 @@
     </section>
 
     <section class="section">
+      <div class="container">
+        <div class="notice-box no-print" role="alert" style="margin-top: 0; margin-bottom: 28px; display: flex; align-items: flex-start; gap: 14px;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;" aria-hidden="true">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+            <line x1="12" y1="9" x2="12" y2="13" />
+            <line x1="12" y1="17" x2="12.01" y2="17" />
+          </svg>
+          <div>
+            <strong>Aviso importante sobre registros anteriores:</strong> Debido a errores técnicos y a la pérdida del servidor anterior, no se cuenta con registros de certificados de ediciones pasadas (2026 y anteriores). El sistema estará disponible con los registros validados a partir de <strong>FLISoL Medellín 2027</strong>.
+          </div>
+        </div>
+      </div>
+
       <div class="container cert-layout">
         <div class="panel-card">
           <h2 class="section-title no-print" style="font-size: 2.1rem; margin-bottom: 14px;">Consultar y descargar</h2>
@@ -121,11 +134,7 @@
             <div class="form-field">
               <label for="anio">Año *</label>
               <select id="anio" name="anio" required>
-                <option value="">Seleccione un año</option>
-                <option value="2027">2027</option>
-                <option value="2026">2026</option>
-                <option value="2025">2025</option>
-                <option value="2024">2024</option>
+                <option value="2027" selected>2027</option>
               </select>
             </div>
 
@@ -151,11 +160,8 @@
           <p style="color: var(--text-secondary); margin-top: 0;">
             Este generador funciona directamente en tu navegador sin necesidad de PHP ni bases de datos externas. Para proteger la privacidad de los participantes, el repositorio solo guarda el hash <code>SHA-256</code> de cada identificador validado, nunca correos ni cédulas en texto plano.
           </p>
-          <p style="color: var(--text-secondary);">
-            <strong>Prueba el generador ahora:</strong> ingresa <code>demo@flisolmedellin.org</code>, tipo <code>Asistente</code> y año <code>2027</code> (o <code>ponente-demo@flisolmedellin.org</code> como <code>Ponente</code>).
-          </p>
           <p style="color: var(--text-muted); font-size: 0.9rem;">
-            ¿Necesitas un certificado de ediciones anteriores que aún no figure en el índice? Al consultar, se preparará automáticamente un mensaje para el equipo organizador.
+            Por la pérdida del hosting anterior no es posible emitir certificados de ediciones pasadas. Si tienes dudas sobre el registro o la certificación de FLISoL Medellín 2027, contáctanos por correo o Telegram.
           </p>
           <div class="hero-actions" style="margin-top: 18px;">
             <a class="btn btn-outline" href="mailto:flisolmedellinofficial@gmail.com?subject=Solicitud%20de%20certificado%20FLISoL%20Medellin">Escribir por correo</a>
