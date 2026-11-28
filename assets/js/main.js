@@ -91,7 +91,10 @@ function initFormLinks2027() {
       link.href = url;
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
-      if (note) note.textContent = 'Formulario oficial activo';
+      if (note) {
+        note.textContent = '';
+        note.hidden = true;
+      }
     } else {
       link.href = fallbacks[key] || `mailto:${email}`;
       if (link.href.startsWith('http')) {
@@ -99,9 +102,8 @@ function initFormLinks2027() {
         link.rel = 'noopener noreferrer';
       }
       if (note) {
-        note.textContent = key === 'preregister'
-          ? 'Mientras se publica el formulario, anunciaremos novedades en Telegram'
-          : 'Formulario externo pendiente de enlace en assets/js/config-2027.js (respaldo por correo)';
+        note.textContent = '';
+        note.hidden = true;
       }
     }
   });
