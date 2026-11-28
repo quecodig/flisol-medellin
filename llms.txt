@@ -1,0 +1,28 @@
+# FLISoL Medellín
+
+> Sitio oficial de FLISoL Medellín (Festival Latinoamericano de Instalación de Software Libre en Medellín, Colombia). Evento comunitario, presencial y gratuito dedicado a promover el software libre, GNU/Linux, el hardware libre y la cultura colaborativa.
+
+## Edición actual: FLISoL Medellín 2027
+- Fecha tentativa: Sábado 24 de abril de 2027 (cuarto sábado de abril)
+- Ciudad: Medellín, Antioquia, Colombia
+- Sede: Por confirmar en Medellín
+- Entrada: Gratuita con registro y control de aforo
+- Convocatorias abiertas: Ponentes y talleristas (CFP), voluntarios e instaladores (InstallFest), aliados y pre-registro de asistentes
+
+## Páginas principales
+- [Portada FLISoL Medellín 2027](https://flisolmedellin.org/): Información general, cuenta regresiva, convocatorias abiertas, líneas temáticas y pilares.
+- [Ponencias 2026](https://flisolmedellin.org/ponencias-2026/): Agenda realizada el 25 de abril de 2026 en MOVA (Centro de Innovación del Maestro, Carrera 53 # 73-115).
+- [Ponencias 2025](https://flisolmedellin.org/ponencias-2025/): Directorio de 6 ponentes y 3 talleristas de la edición 2025.
+- [Ponencias 2024](https://flisolmedellin.org/ponencias-2024/): Archivo completo de 23 conferencias y talleres realizados el 27 de abril de 2024 en UPB Sede Laureles.
+- [Histórico de ediciones](https://flisolmedellin.org/historico/): Línea de tiempo de ediciones recientes de FLISoL Medellín.
+- [Sistema de certificados](https://flisolmedellin.org/certificados/): Validación y descarga de certificados de participación (asistentes, ponentes, voluntarios, patrocinadores y organizadores).
+
+## Contacto y comunidad oficial
+- Correo: flisolmedellinofficial@gmail.com
+- Telegram: https://t.me/comunidadflisolmedellin
+- Wiki FLISoL Colombia: https://flisol.info/Colombia
+- YouTube: https://www.youtube.com/@FLISoLMedellin
+- Facebook: https://www.facebook.com/FLISoLMedellin
+- Instagram: https://instagram.com/flisolmedellin
+- X / Twitter: https://twitter.com/flisolmedellin
+- TikTok: https://www.tiktok.com/@flisol_medellin_oficial

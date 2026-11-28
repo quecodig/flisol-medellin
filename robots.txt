@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /data/
+
+Sitemap: https://flisolmedellin.org/sitemap.xml
