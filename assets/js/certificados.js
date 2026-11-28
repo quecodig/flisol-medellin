@@ -263,7 +263,11 @@
   document.addEventListener('DOMContentLoaded', () => {
     const form = document.getElementById('cert-form');
     const resultBox = document.getElementById('cert-result');
-    const previewWrap = document.getElementById('cert-preview-wrap');
+    const modal = document.getElementById('cert-modal');
+    const modalTitle = document.getElementById('cert-modal-title');
+    const modalSub = document.getElementById('cert-modal-sub');
+    const closeBtn = document.getElementById('cert-modal-close');
+    const dismissBtn = document.getElementById('cert-modal-dismiss');
     const canvas = document.getElementById('cert-canvas');
     const downloadBtn = document.getElementById('cert-download-btn');
     const printBtn = document.getElementById('cert-print-btn');
@@ -271,6 +275,36 @@
     if (!form) return;
 
     let currentRecord = null;
+
+    const openModal = () => {
+      if (!modal) return;
+      modal.hidden = false;
+      requestAnimationFrame(() => modal.classList.add('open'));
+      document.body.style.overflow = 'hidden';
+      if (closeBtn) closeBtn.focus();
+    };
+
+    const closeModal = () => {
+      if (!modal) return;
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+      window.setTimeout(() => {
+        if (!modal.classList.contains('open')) modal.hidden = true;
+      }, 220);
+    };
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (dismissBtn) dismissBtn.addEventListener('click', closeModal);
+    if (modal) {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal && modal.classList.contains('open')) {
+        closeModal();
+      }
+    });
 
     form.addEventListener('submit', async (event) => {
       event.preventDefault();
@@ -289,22 +323,30 @@
       if (match) {
         currentRecord = match;
         resultBox.classList.add('is-success');
-        resultBox.innerHTML = `<strong>Certificado verificado:</strong> ${match.nombre} (${match.tipo}, ${match.anio}) - Código <code>${match.codigo}</code>.`;
+        resultBox.innerHTML =
+          `<strong>Certificado verificado:</strong> ${match.nombre} (${match.tipo}, ${match.anio}) - Código <code>${match.codigo}</code>.` +
+          `<div style="margin-top: 12px;"><button type="button" class="btn btn-outline" id="cert-reopen-btn">Ver certificado de nuevo</button></div>`;
+        const reopenBtn = document.getElementById('cert-reopen-btn');
+        if (reopenBtn) reopenBtn.addEventListener('click', openModal);
+
+        if (modalTitle) modalTitle.textContent = match.nombre;
+        if (modalSub) modalSub.textContent = `${match.tipo} - FLISoL Medellín ${match.anio} | Código: ${match.codigo}`;
+
         await renderCertificate(canvas, match);
-        previewWrap.hidden = false;
+        openModal();
       } else {
         currentRecord = null;
-        previewWrap.hidden = true;
-        const subject = encodeURIComponent(`Solicitud de certificado FLISoL Medellín ${anio} (${tipo})`);
+        closeModal();
+        const subject = encodeURIComponent(`Consulta de certificado FLISoL Medellín ${anio} (${tipo})`);
         const body = encodeURIComponent(
-          `Hola equipo de FLISoL Medellín,\n\nNo encontré mi certificado en el índice estático y solicito validación con estos datos:\n- Correo o documento: ${ident}\n- Tipo: ${tipo}\n- Año: ${anio}\n\nMuchas gracias.`
+          `Hola equipo de FLISoL Medellín,\n\nNo encontré mi certificado y solicito revisión con estos datos:\n- Correo o documento: ${ident}\n- Tipo: ${tipo}\n- Año: ${anio}\n\nMuchas gracias.`
         );
         const mailto = `mailto:flisolmedellinofficial@gmail.com?subject=${subject}&body=${body}`;
         resultBox.classList.add('is-error');
         resultBox.innerHTML =
-          `<strong>No se encontró coincidencia automática</strong> para ese identificador, rol y año en el índice publicado.<br><br>` +
-          `Verifica que hayas escrito el mismo correo o documento usado al registrarte, o envía una solicitud al equipo organizador:<br><br>` +
-          `<a class="btn btn-primary" href="${mailto}">Solicitar validación por correo</a>`;
+          `<strong>No encontramos un certificado</strong> con ese correo o documento, tipo y año.<br><br>` +
+          `Verifica que hayas ingresado los mismos datos de tu registro, o escríbenos para revisarlo:<br><br>` +
+          `<a class="btn btn-primary" href="${mailto}">Solicitar revisión por correo</a>`;
       }
     });
 

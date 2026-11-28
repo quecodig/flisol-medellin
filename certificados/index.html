@@ -144,14 +144,6 @@
           </form>
 
           <div class="notice-box no-print" id="cert-result" hidden></div>
-
-          <div class="cert-preview-wrap" id="cert-preview-wrap" hidden>
-            <canvas id="cert-canvas" class="cert-canvas" aria-label="Vista previa del certificado FLISoL Medellín"></canvas>
-            <div class="cert-actions no-print">
-              <button type="button" class="btn btn-primary" id="cert-download-btn">Descargar imagen (PNG)</button>
-              <button type="button" class="btn btn-outline" id="cert-print-btn">Imprimir / Guardar PDF</button>
-            </div>
-          </div>
         </div>
 
         <aside class="panel-card no-print">
@@ -173,6 +165,27 @@
       </div>
     </section>
   </main>
+
+  <div class="cert-modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+    <div class="cert-modal-dialog">
+      <div class="cert-modal-header">
+        <div class="cert-modal-meta">
+          <span class="eyebrow" style="width: fit-content; margin-bottom: 4px;">Certificado verificado</span>
+          <h2 class="cert-modal-title" id="cert-modal-title">Certificado FLISoL Medellín</h2>
+          <p class="cert-modal-sub" id="cert-modal-sub"></p>
+        </div>
+        <button type="button" class="cert-modal-close" id="cert-modal-close" aria-label="Cerrar certificado">&times;</button>
+      </div>
+      <div class="cert-modal-body">
+        <canvas id="cert-canvas" class="cert-canvas" aria-label="Vista previa del certificado FLISoL Medellín"></canvas>
+      </div>
+      <div class="cert-actions">
+        <button type="button" class="btn btn-outline" id="cert-modal-dismiss">Cerrar</button>
+        <button type="button" class="btn btn-outline" id="cert-print-btn">Imprimir / Guardar PDF</button>
+        <button type="button" class="btn btn-primary" id="cert-download-btn">Descargar imagen (PNG)</button>
+      </div>
+    </div>
+  </div>
 
   <footer class="site-footer">
     <div class="container">

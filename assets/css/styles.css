@@ -1531,25 +1531,121 @@ a:hover {
   color: var(--text-muted);
 }
 
-/* ---------- Certificate Canvas Preview ---------- */
-.cert-preview-wrap {
-  margin-top: 22px;
+/* ---------- Certificate Modal Preview ---------- */
+.cert-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(5, 5, 8, 0.86);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
+}
+
+.cert-modal[hidden] {
+  display: none;
+}
+
+.cert-modal.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.cert-modal-dialog {
+  width: min(100%, 960px);
+  max-height: 92vh;
+  overflow-y: auto;
+  background: var(--bg-elevated);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72);
+  padding: 24px;
   display: grid;
+  gap: 18px;
+  transform: translateY(10px) scale(0.98);
+  transition: transform 0.22s ease;
+}
+
+.cert-modal.open .cert-modal-dialog {
+  transform: translateY(0) scale(1);
+}
+
+.cert-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
   gap: 16px;
+}
+
+.cert-modal-meta {
+  display: grid;
+  gap: 4px;
+}
+
+.cert-modal-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+  color: var(--text-primary);
+}
+
+.cert-modal-sub {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.cert-modal-close {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 1.45rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.cert-modal-close:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.cert-modal-body {
+  display: flex;
+  justify-content: center;
 }
 
 .cert-canvas {
   width: 100%;
+  max-height: 62vh;
+  object-fit: contain;
   height: auto;
   border-radius: var(--radius-md);
-  border: 1px solid var(--accent-border);
-  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border-strong);
   background: #0b0b0e;
 }
 
 .cert-actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
   gap: 12px;
 }
 
@@ -1558,15 +1654,35 @@ a:hover {
   .site-footer,
   .page-banner,
   .telegram-float,
-  .no-print {
+  .no-print,
+  .cert-modal-header,
+  .cert-actions {
     display: none !important;
   }
   body {
     background: #ffffff;
   }
+  .cert-modal.open {
+    position: static !important;
+    padding: 0 !important;
+    background: transparent !important;
+    backdrop-filter: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  .cert-modal-dialog {
+    width: 100% !important;
+    max-height: none !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    transform: none !important;
+  }
   .cert-canvas {
     border: none;
     box-shadow: none;
+    max-height: none;
     max-width: 100%;
   }
 }
