@@ -1467,29 +1467,78 @@ a:hover {
 
 .tracks-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 22px;
 }
 
 .track-card {
-  background: var(--bg-surface);
+  grid-column: span 2;
+  background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 22px 20px;
+  border-radius: var(--radius-lg);
+  padding: 30px 28px;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.track-card:nth-child(4),
+.track-card:nth-child(5) {
+  grid-column: span 3;
+}
+
+.track-card:hover {
+  border-color: var(--accent-border);
+  transform: translateY(-3px);
+}
+
+.track-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
 }
 
 .track-card h3 {
-  margin: 0 0 8px;
+  margin: 0;
   font-family: var(--font-display);
-  font-size: 1.5rem;
+  font-size: 1.9rem;
   letter-spacing: 0.04em;
-  color: var(--accent);
+  line-height: 1.05;
+  color: var(--text-primary);
 }
 
 .track-card p {
   margin: 0;
-  font-size: 0.92rem;
+  font-size: 0.98rem;
   color: var(--text-secondary);
+}
+
+@media (max-width: 960px) {
+  .tracks-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .track-card,
+  .track-card:nth-child(4) {
+    grid-column: span 1;
+  }
+  .track-card:nth-child(5) {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .tracks-grid {
+    grid-template-columns: 1fr;
+  }
+  .track-card,
+  .track-card:nth-child(4),
+  .track-card:nth-child(5) {
+    grid-column: span 1;
+    min-height: 0;
+  }
 }
 
 .roadmap-strip {
