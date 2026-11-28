@@ -1,0 +1,232 @@
+[
+  {
+    "name": "Sebastián Amaya",
+    "photo": "sebastian.jpg",
+    "bio": "Ingeniero En Telecomunicaciones amante del software libre y la soluciones OpenSource enfocados a Pymes",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "09:00 a 10:00 en Bloque 9 Aula 508",
+    "place": "UPB - Sede Laureles",
+    "talk": "Taller práctico o Workshop: Soluciones OpenSource Pymes",
+    "description": "Mediante el OpenSource podemos brindar soluciones sólidas seguras efectivas y muy importante a la compañía, ofrecemos soluciones de nivel corporativo como Nube Privada (Nextcloud) herramientas de proyectos de alto nivel (OpenProject), Soluciones de virtualización como (Proxmox), Helpdesk (GLPI), Servicios de Monitoreos (Uptime Kuma), Soluciones de Escritorio Remoto (Apache Guacamole), Actualmente con IL Asesorías brindamos soporte administración y soluciones basadas en OpenSource para compañías Pymes (web: www.ilasesorias.com)se brinda una charla guiada de como implementar estás herramientas bajo entorno de Contenedores Dockers"
+  },
+  {
+    "name": "PhD. Diego José Luis Botia",
+    "photo": "diego.png",
+    "bio": "Ingeniero de Sistemas y Computación , Especialista en Construcción de Software para Redes, Maestría en Software Libre, Doctor en Ingeniería Electrónica. Es miembro del grupo de investigación Intelligent Information Systems Laboratory (IN2LAB) de la Universidad de Antioquia. Profesor Asociado del programa Ingeniería de Sistemas de la Universidad de Antioquía. Actualmente es Jefe del Departamento de Ingeniería de Sistemas de la Universidad de Antioquía. Tengo experiencia de más de 15 años en desarrollo de software empresarial. He sido conferencista y ponente en importantes congresos nacionales e internacionales y sus áreas de trabajo incluyen, desarrollo de software para la web, cloud computing, calidad de la experiencia en sistemas multimedia, seguridad de la información, arquitecturas de software",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "09:00 a 10:00 en Auditorio Pio XII: bloque 6 piso 2",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia: Primeros Pasos con GraphQL y SpringBoot",
+    "description": "Se presentarán los principales conceptos de las APIs basadas en GraphQL que se está convirtiendo en uno de los reemplazos naturales para las APIs REST. Se mostrará como enlazarlo con proyectos basados en Spring Boot y como realizar pruebas básicas entendiendo el IDL Schema."
+  },
+  {
+    "name": "Marcos Fermin",
+    "photo": "marcos.jpeg",
+    "bio": "Ingeniero en sistemas, Musico y Experto en Infraestructura. Actualmente Lead Systems Administrator en City University of New York (CUNY)",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "09:00 a 10:00 en Conferencias Virtuales: Bloque 9 aula 403",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia Virtual: Virtualizacion con Proxmox VE",
+    "description": "En este Webinar presentaremos la herramienta de virtualizacion Proxmox VE, sus características, funciones, aplicaciones y ejemplos puntuales."
+  },
+  {
+    "name": "Luisa Fernanda Medina",
+    "photo": "https://flisol.quecodigo.com/luisa.jpeg",
+    "bio": "Líder Nacional de la iniciativa Datos Abiertos, MinTIC Ingeniera de Sistemas y Telemática con más de 20 años de experiencia profesional, Especialista en Sistemas de información en la Organización, Máster en Diseño y Gestión de Proyectos de Tecnología y Certificada Project Management Profesional(PMP). Desde 2011 cuando se integró al equipo del Programa Gobierno en línea del Ministerio TIC, ha liderado proyectos de envergadura para el país como Notarias en línea, Soluciones Móviles de Gobierno y Datos Abiertos; ha estado al frente del diseño, impulso e implementación de esquemas innovadores de adquisición de tecnología como fábricas de software y servicios tecnológicos; Cuenta con una amplia experiencia en Gobierno digital, ciudades inteligentes, datos abiertos, gobierno abierto y software libre. Actualmente desempeña el cargo de Asesora del Viceministerio de Transformación, como líder nacional de la iniciativa datos abiertos de la Dirección de Gobierno Digital.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "09:00 a 10:00 en Auditorio Ignacio Vieira: bloque 10 piso 1",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia: Desbloqueando el Potencial de los Datos Abiertos en Colombia",
+    "description": "En este espacio les contaremos acerca del potencial de los datos abiertos disponibles en Colombia en el portal nacional datos.gov.co. más de 8000 conjuntos de Datos gratuitos, reutilizables y consumibles vía API facilitando el desarrollo de aplicaciones web y móviles, herramientas de toma de decisiones, productos periodísticos de datos, investigaciones académicas y ejercicios de supervisión y control social por parte de la academia, desarrolladores, sociedad civil y periodistas de datos."
+  },
+  {
+    "name": "Oscar Barajas",
+    "photo": "OscarBarajas.jpeg",
+    "bio": "Desarrollador Front-end, creando mi primera página web en el 2001, Actualmente Learning Engineer en Platzi, Microsoft MVP - #JavaScript #React #Web3 #WithAstro - MX CO",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "10:00 a 11:00 en Auditorio Pio XII: bloque 6 piso 2",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia: Crear Open Source con Inteligencia Artificial",
+    "description": "Aprende a fusionar la inteligencia artificial con proyectos de código abierto. Descubrirás cómo crear soluciones innovadoras y colaborativas. Mejorando la satisfacción de los desarrolladores hasta un 60% y tener más oportunidades laborales. Utiliza IA para subtítulos en tiempo real y traducción."
+  },
+  {
+    "name": "Edwin A. Garzón R.",
+    "photo": "edwin.jpg",
+    "bio": "CiberSeguridad defensiva",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "10:00 a 11:00 en Bloque 9 Aula 508",
+    "place": "UPB - Sede Laureles",
+    "talk": "Taller práctico o Workshop: Hardening de PfSense y OpenVPN",
+    "description": "Técnicas de aseguramiento para Pfsense y Open VPN"
+  },
+  {
+    "name": "Klaibson Natal Ribeiro Borges",
+    "photo": "klaibson.png",
+    "bio": "Licenciado en Administración de Empresas, Especialista en Gestión de Proyectos en Tecnologías de la Información y Docencia en Educación Tecnológica y Profesional. Miembro de la comunidad brasileña de Software Libre desde 2007. Escritor de libros y tutoriales sobre Software Libre. Organizador y ponente en varios eventos de Software Libre (Flisol Brasil y Latino América, Moodle Moot, Latinoware, etc.). Colaborador del Proyecto OnlyOffice, desarrollando traducción de artículos y materiales y difundiendo OnlyOffice en todo Brasil.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "10:00 a 11:00 en Conferencias Virtuales: Bloque 9 aula 403",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia Virtual: OnlyOffice - Su Nueva Suite de Oficina",
+    "description": "En esta presentación conocerás la suite ofimática OnlyOffice, que es gratuita y de código abierto, que se ejecuta en la nube, escritorio, móvil y servidor. Muy conocido en Europa, sin embargo, está dando sus primeros pasos en América Latina. También se demostrarán formas de contribuir al proyecto."
+  },
+  {
+    "name": "Magister Andres Ruiz",
+    "photo": "andresruiz.jpeg",
+    "bio": "Andrés es un Ingeniero de Software con diez años de experiencia haciendo que los computadores resuelvan problemas humanos. En su vida profesional, ha tenido la oportunidad de trabajar en empresas como Amazon, Reddit y Spotify, además de numerosos startups como 3D Hubs, Unidex y River.con, lo cual le ha dado la experiencia necesaria para identificar los factores que determinan el éxito o fracaso de un proyecto de software. Actualmente, Andrés está obsesionado con Elixir, pero domina Go, Python y Java, además de varias bases de datos. Adicionalmente, es un amante de las",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "11:00 a 12:00 en Auditorio Ignacio Viera: bloque 10 piso 1",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia: Elixir y tú: una verdadera historia de amor",
+    "description": "Te intriga la programación funcional? Has escuchado las historias casi míticas de Whatsapp corriendo Erlang? Te gusta Ruby, pero odias Ruby? Pues estás en el lugar adecuado. En esta charla, Andrés dará una introducción al lenguaje de programación más cool de la última década: Elixir! Combinando las primitivas de concurrencia de Erlang/OTP, la sintaxis de Ruby y la programación funcional, Elixir hará que tu vida como programador sea sencilla, des complicada y predecible. No más Redis o Memcached o Celery. No más Nginx o Systemd. Elixir te brindará todas las herramientas necesarias para que tus aplicaciones sean robustas, escalables y mantenibles."
+  },
+  {
+    "name": "Juan Camilo Ríos",
+    "photo": "juanrios.jpeg",
+    "bio": "Soy ingeniero informático, emprendedor y amante del software libre.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "11:00 a 12:00 en Bloque 9 Aula 508",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia: Una alternativa a docker",
+    "description": "Veremos una alternativa a docker, una herramienta para administrar contenedores, pods e imágenes."
+  },
+  {
+    "name": "Liz Dahianna Noreña Giraldo",
+    "photo": "liz.png",
+    "bio": "Soy ingeniera de sistemas egresada de la Universidad tecnológica de Pereira, apasionada por la tecnología, pero sobre todo por la calidad del software, para ello he empezado a trazar el rumbo en esta disciplina adquiriendo certificaciones inicialmente en Certified Tester Foundation Level y en agile tester de ISTQB. Me encanta participar de cursos, conferencias, charlas donde pueda aprender más sobre la calidad del software, nuevas tecnologías para afianzar más mis conocimientos sobre este ámbito y sobre todo en pruebas de software. Actualmente me desempeño como QA funcional Junior en una startup de salud, y mantengo en contacto con estudiantes que cuentan con un semillero de investigación en la UTP para intercambiar ideas y conocimientos sobre todo lo concerniente al mundo del testing, y empezar a adquirir conocimientos en la automatización de pruebas para ir complementando mi perfil profesional. Me encanta siempre aprender cosas nuevas, incluso temas diferentes a la tecnología, vivo en Medellín pero soy de Pereira, y decidí inscribirme a esta charla porque quiero en primera instancia vencer el miedo a hablar en público y por último y no menos importante conocer otros perfiles profesionales, otras organizaciones y llevarme nuevos conocimientos.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "11:00 a 12:00 en Auditorio Ignacio Vieira: bloque 10 piso 1",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia: El mundo del testing con herramientas open source",
+    "description": "En mi charla abordaré la importancia de las pruebas de software en la actualidad, como podemos utilizar herramientas open source a nuestro favor , para automatizar, gestionar pruebas, pero a su vez saber a que desafíos o que consideraciones deberíamos tener para poder implementarlas."
+  },
+  {
+    "name": "M.Sc Galoget Latorre",
+    "photo": "Galoget.png",
+    "bio": "Con una destacada trayectoria en Ciberseguridad, Penetration Testing, Ethical Hacking e Informática Forense a nivel internacional, nuestro invitado se ha consolidado como una figura relevante en el ámbito global. Actualmente se desempeña como Penetration Tester | Ethical Hacker | Red Team Leader en Hackem Cybersecurity, liderando proyectos de Consultoría y Capacitación tanto en Ecuador como en el extranjero. Su sólido conocimiento y habilidades técnicas están respaldados por una amplia gama de Certificaciones Internacionales en Ciberseguridad, con un enfoque en Seguridad Ofensiva y Pruebas de Intrusión, como OSCP, OSWP, CEH Practical, eCPPT, eCXD, eMAPT, CNPen y CAPen, HTB CSS (AWS, GCP, Azure), entre otras. Además de su destacada labor en consultoría y divulgación, es un contribuyente activo de algunos Proyectos Open Source orientados a Seguridad. Ha reportado vulnerabilidades en diferentes plataformas y productos de software (Bug Bounty), registrando CVEs. Además, se desempeña como Líder OWASP Ecuador [CEC-EPN], Embajador del Proyecto Fedora GNU Linux y Ex-Presidente IEEE Computer Society [EPN]. También ejerce como Docente en Academias Internacionales, incluyendo la CEC-EPN, Hackem Academy y Capacitación USACH, donde imparte conocimientos sobre Ciberseguridad, Seguridad Ofensiva, Hacking Ético, Pentesting Cloud, Python Ofensivo y Red Team. Su compromiso con la excelencia se ve reflejado en su continua formación académica, habiendo obtenido Certificados Profesionales en Ciberseguridad de Universidades Internacionales reconocidas como Georgia Institute of Technology, Stanford University, Rochester Institute of Technology y Florida International University, entre otras.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "11:00 a 12:00 en Auditorio Pio XII: bloque 6 piso 2",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia: Hacking Identities: The Art of Becoming Anyone",
+    "description": "Sumérgete en el fascinante mundo de los deepfakes, donde la realidad y la ficción se entrelazan. En esta charla emocionante, descubrirás cómo las herramientas de Software Libre en Python se convierten en las varitas mágicas para poder transformar rostros, voces y contextos con asombrosa precisión. A través del poder de la inteligencia artificial y el machine learning, exploraremos cómo entrenar diferentes modelos para generar deepfakes, desde la simple sustitución de caras en fotografías hasta la creación de vídeos hiperrealistas que desafían nuestra percepción de la verdad. ¿Qué tan lejos puede llegar la tecnología? ¿Y cómo podemos distinguir la realidad de la ficción en un mundo saturado de imágenes manipuladas? Únete a nosotros mientras desentrañamos los misterios detrás de esta tecnología controvertida, explorando sus aplicaciones, implicaciones éticas y desafíos futuros. Prepárate para cuestionar tus propias percepciones y sumergirte en un viaje que desafiará tus sentidos y tu comprensión de lo que es posible en el mundo digital de hoy."
+  },
+  {
+    "name": "Magister Guillermo Domínguez Aguilar",
+    "photo": "guillermo.png",
+    "bio": "Académico Investigador de la Universidad Autónoma de Aguascalientes. Experiencia de 33 años en uso de Software Libre",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "11:00 a 12:00 en Conferencias Virtuales: Bloque 9 aula 403",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia Virtual: Gestión empresarial de documentos bajo Software Libre",
+    "description": "A través de esta plática describiremos el cómo usando Software de Código Libre se puede implementar una solución de gestión de documentos digitales la cual le permita a las organizaciones de cualquier nivel el presentar capacidades de almacenar de forma segura y privada, distribuir de forma compartida y hasta asegurar con firmas digitales los documentos relativos al trabajo cotidiano generados dentro de estas organizaciones y de forma privada. Debemos de tomar en cuenta que una familia y los documentos para ella se debe de tomar en cuenta como una organización, pequeña, pero que en escala puede también beneficiarse de esta herramienta. Los espero para caminar de la mano en la exploración de estas maravillosas herramientas."
+  },
+  {
+    "name": "Miguel Zuluaga Sánchez",
+    "photo": "miguel.png",
+    "bio": "Soy un profesional versátil que fusiona la mentalidad analítica de un ingeniero con la sensibilidad creativa de un diseñador, capaz de crear proyectos interactivos que conectan con las personas. Durante los últimos 3 años he estado trabajando con Software libre a diario enfocado al sector de la animación 3D.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "13:00 a 14:00 en Bloque 9 Aula 508",
+    "place": "UPB - Sede Laureles",
+    "talk": "Taller práctico o Workshop: Crea un mundo 3D en Blender",
+    "description": "Vamos a conocer cómo utilizar el software 3D libre más famoso del momento, logrando construir y renderizar una escena simple. Este ejercicio le puede ser útil tanto para artistas como para dueños de negocio que estén buscando maneras diferentes de presentar sus productos"
+  },
+  {
+    "name": "Miguel Useche",
+    "photo": "miguelu.jpg",
+    "bio": "Miguel es ingeniero de software en Skillshare y un ferviente defensor de las tecnologías libres. Cuando no está rodando sobre su patineta, dedica su tiempo libre a colaborar en diversas comunidades de código abierto desde hace décadas, contribuyendo con código, traducciones, redacción de artículos, charlas, organización de eventos, entre otras actividades. Ha sido un pilar en la fundación de varias comunidades de Software Libre en Venezuela y es el organizador del meetup de WordPress más antiguo del país. Además, ha ejercido como profesor de Sistemas Operativos y Programación en la Universidad del Táchira. Desde 2010, ha estado activamente involucrado con Mozilla, formó parte del programa Mozilla TechSpeaker, aunque su pasión sigue siendo la divulgación de las últimas y más innovadoras tecnologías abiertas para construir una web mejor.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "13:00 a 14:00 en Auditorio Ignacio Viera: bloque 10 piso 1",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia: Software libre para todos: descubre cómo puedes participar y contribuir",
+    "description": "En esta charla, exploraremos cómo cada persona, independientemente de su formación o experiencia técnica, puede contribuir al emocionante mundo del código abierto. Desde compartir conocimientos hasta probar nuevas funcionalidades, organizar eventos, pasando por informar errores y promover la diversidad, descubriremos cómo todos podemos desempeñar un papel fundamental en el desarrollo y la promoción de proyectos de código abierto. Descubre las diversas formas en que podemos colaborar, aprender juntos y hacer una diferencia en la comunidad del software libre. ¡Juntos, podemos construir un futuro digital más abierto, inclusivo y colaborativo para todos!"
+  },
+  {
+    "name": "Magister Mauricio Betancourt",
+    "photo": "mauricio.jpg",
+    "bio": "Ingeniero Electronico egresado de la UPB, con master en diseño y desarrollo de videojuegos. Desarrollador senior con más de 15 años de experiencia, cofundador de Indie Level Studio, donde se desempeña en los roles de Director de desarrollo y creativo.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "13:00 a 14:00 en Auditorio Pio XII: bloque 6 piso 2",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia: Godot?",
+    "description": "\"Rainak\", un videojuego creado con un motor de código abierto, ha sido nominado como mejor juego de puzzle en los Game Awards de Game Connection. En esta charla, exploraremos cómo el uso de este motor, Godot, ha transformado nuestra experiencia en el desarrollo de videojuegos. Desde su implementación en la creación de \"Rainak\", hemos sido testigos de un cambio significativo en nuestra capacidad para materializar ideas creativas y resolver desafíos técnicos. Analizaremos las características clave de Godot que han facilitado este proceso, así como los beneficios tangibles que hemos experimentado en términos de eficiencia, flexibilidad y calidad. Además, reflexionaremos sobre cómo esta experiencia ha influido en nuestra visión y enfoque en futuros proyectos de desarrollo de videojuegos."
+  },
+  {
+    "name": "Carlos Gutierrez",
+    "photo": "carlos.jpg",
+    "bio": "Desarrollador de videojuegos, realidad aumentada, virtual e inteligencia artificial",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "14:00 a 15:00 en Bloque 9 Aula 508",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia: Entrenar modelos de IA para el desarrollo de videojuegos",
+    "description": "Como entrenar modelos y desplegarlos para que sirvan como asistentes en el desarrollo de videojuegos"
+  },
+  {
+    "name": "Manuel Gil",
+    "photo": "manuel.png",
+    "bio": "¡Hola! Soy Manuel Gil, desarrollador de software, conferenciante, creador de contenidos y entusiasta del código abierto.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "14:00 a 15:00 en Auditorio Pio XII: bloque 6 piso 2",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia: De la idea a la acción: Crea tu propio proyecto Open Source",
+    "description": "En esta charla, exploraremos el emocionante viaje de convertir una idea en un proyecto open source vibrante y colaborativo. Desde la conceptualización hasta la implementación, descubriremos los pasos prácticos y las estrategias clave para llevar tu visión a la realidad del mundo del código abierto. Aprenderemos cómo superar los desafíos comunes, involucrar a la comunidad, y mantener una cultura de transparencia y colaboración en cada etapa del proceso. Ya sea que seas un desarrollador novel o un empresario experimentado, esta charla te equipará con los conocimientos y la inspiración necesarios para embarcarte en tu propio viaje hacia la creación de un proyecto open source exitoso y significativo."
+  },
+  {
+    "name": "Luis Sebastian Bravo Chacon",
+    "photo": "sagema.png",
+    "bio": "Soy ingeniero forestal de la Universidad Nacional de Colombia, sede Medellín, apasionado por la cartografía. Pertenezco a la red global de Jóvenes Mapeadores, YouthMappers, desde 2022 y soy miembro activo de la comunidad de OpenStreetMap Colombia. Actualmente formo parte de la brigada de mapeo humanitario para Latinoamérica y el Caribe del Humanitarian OpenStreetMap Team. Me apasiona la naturaleza, la cartografía y la diversidad, por lo que en los últimos años he participado activamente en voluntariados como la Red Nacional de Jóvenes por el Ambiente y el Voluntariado Diverso.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "14:00 a 15:00 en Auditorio Ignacio Viera: bloque 10 piso 1",
+    "place": "UPB - Sede Laureles",
+    "talk": "Taller practico o Workshop: Mi casa desde el espacio: Una introducción a las herramientas geoespaciales de código abierto.",
+    "description": "En este taller, exploraremos cómo acercarnos a las tecnologías geoespaciales de software libre a través de OpenStreetMap. Aprenderemos cómo construir, descargar y manipular datos geoespaciales, y cómo esta plataforma nos permite ser parte activa de la planificación en nuestros territorios."
+  },
+  {
+    "name": "Magister Diego Humberto Olarte Roa",
+    "photo": "diegohumberto.png",
+    "bio": "Soy Licenciado en Lenguas Modernas graduado de la Pontificia Universidad Javeriana. Tengo una maestría en Evaluación y Aseguramiento de la Calidad de la Educación de la Universidad Externado de Colombia. No soy un experto ni desarrollador de tecnología pero un aficionado del uso de estas herramientas para potencializar los ambientes de aprendizaje.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "15:00 a 16:00 en Auditorio Pio XII: bloque 6 piso 2",
+    "place": "UPB - Sede Laureles",
+    "talk": "Taller práctico o Workshop: Transformando la Educación en Colombia: Un Viaje con la Inteligencia Artificial y la Realidad Aumentada",
+    "description": "En la conferencia se aborda el impacto que la Inteligencia Artificial (IA) y la Realidad Aumentada (RA) podrían tener en la educación en Colombia. Se resalta cómo la IA puede ajustar el aprendizaje de acuerdo a las necesidades individuales de los estudiantes, mientras que la RA ofrece experiencias inmersivas que van más allá del entorno de un aula convencional. Se destaca el potencial de estas tecnologías para mejorar la calidad y accesibilidad de la educación, así como para superar las diferencias geográficas y socioeconómicas. Se subraya la necesidad de un compromiso continuo por parte de los educadores, formuladores de políticas y la sociedad en general para garantizar que todos los estudiantes puedan beneficiarse de estas innovaciones educativas."
+  },
+  {
+    "name": "Johan Sebastian Salazar",
+    "photo": "JOHANSEBASTIANSALAZAR.jpeg",
+    "bio": "Soy Johan Salazar, un Ingeniero de Software y Científico de Datos dedicado a la Inteligencia Artificial y al desarrollo ágil. A lo largo de mi carrera, he enfrentado desafíos técnicos complejos y siempre he estado comprometido con fomentar prácticas éticas y sostenibles en el ámbito tecnológico. Aunque mi contribución activa a la comunidad de código abierto está aún en sus inicios, estoy firmemente decidido a aportar y compartir mi conocimiento y experiencia en este espacio vital. Mi pasión no solo radica en la tecnología misma, sino en el poder de la colaboración y el intercambio de ideas para impulsar la innovación. Con entusiasmo, busco participar como ponente en su evento, con la esperanza de inspirar y fomentar un diálogo constructivo sobre el futuro colaborativo y transformador que el software libre ofrece a nuestra sociedad.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "15:00 a 16:00 en Bloque 9 Aula 508",
+    "place": "UPB - Sede Laureles",
+    "talk": "Taller práctico o Workshop: Modelos open source de inteligencia artificial",
+    "description": "En mi próxima charla, \"Modelos Open Source de Inteligencia Artificial\", exploraremos cómo la revolución del código abierto está democratizando la IA, permitiendo a investigadores, desarrolladores y empresas acceder a herramientas avanzadas sin precedentes. Profundizaremos en plataformas líderes como Hugging Face, que están al frente de esta transformación, ofreciendo modelos de IA listos para usar y altamente eficientes que potencian desde proyectos personales hasta soluciones empresariales globales. Discutiremos casos de éxito, el impacto en la aceleración de la innovación y cómo estos modelos no solo facilitan el desarrollo tecnológico sino que también fomentan una comunidad colaborativa en torno a la IA. Esta charla es una invitación a sumergirse en el mundo del software libre de IA, descubrir recursos disponibles y entender cómo contribuir y beneficiarse de esta era de innovación abierta."
+  },
+  {
+    "name": "Santiago González Gómez",
+    "photo": "santiagogg.png",
+    "bio": "Soy Ingeniero Civil de la Universidad Nacional de Colombia, y desde hace unos meses descubrí el poder que tienen los datos abiertos para generar impactos positivos en la comunidad. Me entusiasma saber que al mapear una vía, un río, una casa o un árbol, estoy contribuyendo a construir comunidades más resilientes.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "15:00 a 16:00 en Auditorio Ignacio Viera: bloque 10 piso 1",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia: Software libre en la gestion del riesgo: Resiliencia climatica desde la visión comunitaria.",
+    "description": "En esta presentación, exploraremos cómo el uso de software libre puede fortalecer la gestión del riesgo frente a eventos climáticos extremos. Nos centraremos en la perspectiva comunitaria, destacando cómo estas herramientas pueden empoderar a las comunidades para enfrentar y adaptarse a los desafíos del cambio climático."
+  },
+  {
+    "name": "Horacio Rodriguez",
+    "photo": "HORACIORODRIGUEZSOTO.jpeg",
+    "bio": "Ingeniero informatico especialista en gerencia de proyectos, amante de Software Libre aplicada a temas de ciberseguridad - Administración Servidores y Servicios (Active Directory, DHCP, DNS, Usuarios, Hosting) - SysAdmin, Linux, Windows Server y MySQL (DNS, DHCP, NTP, TCP/IP, FTP y Firewalls). - Gestión de seguridad informática (Backups, Disaster Recovery, Firewalls Endian, IPCOP, UTMS)",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "16:00 a 17:00 en Bloque 9 Aula 508",
+    "place": "UPB - Sede Laureles",
+    "talk": "Taller practico o Workshop: Security Onion una herramienta open source para monitoreo de la seguridad empresarial",
+    "description": "Es una distribución de Linux de fuente abierta y gratuita para detección de intrusiones, monitoreo de seguridad empresarial y administración de registros. Incluye Elasticsearch, Logstash, Kibana, Snort, Suricata, Bro, OSSEC, Sguil, Squert, NetworkMiner y muchas otras herramientas de seguridad."
+  },
+  {
+    "name": "Magister Oscar Eduardo Sánchez García",
+    "photo": "citations.jpg",
+    "bio": "Ingeniero de Sistemas y Computación. Maestría en Educación con énfasis en ambientes de aprendizaje mediados por TIC. Investigador adscrito al Grupo de Investigación, Desarrollo y Aplicación en Telecomunicaciones e Informática -GIDATIC- de la Universidad Pontificia Bolivariana. Su experiencia en proyectos de ingeniería de software y contenidos digitales interactivos, desarrollador para la industría, profesor y coordinador académico de pregrado y posgrado. Actualmente lidera el Semillero de Investigación sobre Experimentación en TIC de la escuela de Ingeniería de la UPB.",
+    "date": "Sábado 27 de abril de 2024",
+    "time": "16:00 a 17:00 en Auditorio Pio XII: bloque 6 piso 2",
+    "place": "UPB - Sede Laureles",
+    "talk": "Conferencia: Open Twins: Ecosistema integrado para la construcción de gemelos digitales",
+    "description": "La idea de los gemelos digitales ha crecido considerablemente adquiriendo un gran protagonismo e impacto en la investigación en los últimos años. Si bien, grandes empresas como Siemens, Microsoft y Dassault han desarrollado sus propias soluciones para la construcción y uso de gemelos digitales, en el campo del código abierto se consolida un ecosistema de gemelos digitales de manera integrada, capaz de combinar las últimas tecnologías: internet de las cosas (IoT), inteligencia artificial (IA), monitorización, modelos de simulación y visualización en 3D. En esta charla presentamos un panorama de las arquitecturas opensource para el desarrollo e integración de gemelos digitales"
+  }
+]

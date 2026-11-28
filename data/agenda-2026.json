@@ -1,0 +1,56 @@
+{
+  "edicion": 2026,
+  "fecha": "Sábado 25 de abril de 2026",
+  "sede": "MOVA - Centro de Innovación del Maestro",
+  "direccion": "Carrera 53 # 73-115, Medellín, Antioquia",
+  "actividades": [
+    {
+      "hora": "09:00 AM",
+      "titulo": "Bienvenida y apertura del evento",
+      "ponente": "Equipo organizador FLISoL Medellín",
+      "tipo": "apertura"
+    },
+    {
+      "hora": "09:15 AM",
+      "titulo": "PHP: Software Libre y su relevancia en la Web moderna",
+      "ponente": "Jaime Berrio Arenas (desde España)",
+      "tipo": "ponencia"
+    },
+    {
+      "hora": "09:50 AM",
+      "titulo": "Open Source: impulsando la inclusión en la era digital",
+      "ponente": "Horacio Rodríguez Soto",
+      "tipo": "ponencia"
+    },
+    {
+      "hora": "10:30 AM",
+      "titulo": "Receso y networking comunitario",
+      "ponente": "Espacio de encuentro con ponentes y asistentes",
+      "tipo": "receso"
+    },
+    {
+      "hora": "10:50 AM",
+      "titulo": "Software Libre + IA + Automatización",
+      "ponente": "Diego A. Escobar Figueroa",
+      "tipo": "ponencia"
+    },
+    {
+      "hora": "11:30 AM",
+      "titulo": "PostgreSQL con IA: cómo hacer búsquedas inteligentes dentro de tu base de datos",
+      "ponente": "Jaime Casanova",
+      "tipo": "ponencia"
+    },
+    {
+      "hora": "12:10 PM",
+      "titulo": "Conversatorio final",
+      "ponente": "Panel abierto con comunidad y ponentes",
+      "tipo": "conversatorio"
+    },
+    {
+      "hora": "01:00 PM",
+      "titulo": "Cierre del evento",
+      "ponente": "Despedida y fotografía grupal",
+      "tipo": "cierre"
+    }
+  ]
+}

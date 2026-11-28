@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página no encontrada - FLISoL Medellín</title>
+  <meta name="theme-color" content="#070709" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Jost:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070709;
+      --surface: #111115;
+      --accent: #ffa646;
+      --accent-strong: #ff8c1a;
+      --text: #ffffff;
+      --muted: #cfd3da;
+      --border: rgba(255, 255, 255, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: radial-gradient(circle at 50% 20%, rgba(255, 166, 70, 0.16), transparent 55%), var(--bg);
+      color: var(--text);
+      font-family: 'Jost', system-ui, sans-serif;
+      text-align: center;
+    }
+    .card {
+      max-width: 580px;
+      padding: 40px 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: rgba(255, 166, 70, 0.14);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-family: 'Bebas Neue', Impact, sans-serif;
+      font-size: clamp(2.8rem, 7vw, 4.4rem);
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      line-height: 0.96;
+    }
+    p {
+      margin: 0 0 28px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #0b0b0e;
+      font-weight: 600;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .btn:hover { background: var(--accent-strong); }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="eyebrow">Error 404</span>
+    <h1>En algún lugar del Kernel...</h1>
+    <p>La página que buscas no existe o cambió de dirección durante la migración del sitio a GitHub Pages.</p>
+    <a class="btn" id="home-link" href="./">Volver al inicio</a>
+  </main>
+  <script>
+    (function () {
+      var link = document.getElementById('home-link');
+      if (link) {
+        link.href = window.location.hostname.endsWith('github.io') ? '/flisol-medellin/' : '/';
+      }
+    })();
+  </script>
+</body>
+</html>
